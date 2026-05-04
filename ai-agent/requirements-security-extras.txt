@@ -1,0 +1,20 @@
+# Dependencias opcionales: análisis web y utilidades invocables con runCommand.
+# asyncio es stdlib en Python 3 — no instalar por pip.
+#
+# No incluidos aquí (instalación manual / otro gestor):
+# - wfuzz: pip>=24.1 rechaza metadatos del wheel; el script install-tools-venv baja pip temporalmente.
+#   Además wfuzz no funciona en Python 3.12+ (usa el modulo imp). Usar Python 3.11 en el venv o Docker/WSL.
+# - theHarvester / XSStrike: el script install-tools-venv.ps1 los instala o clona (XSStrike no es paquete pip).
+# - Go, PostgreSQL, nmap, ZAP, Docker: winget/choco o instalador del vendor.
+#
+requests==2.31.0
+beautifulsoup4==4.12.2
+selenium==4.15.0
+scapy==2.5.0
+cryptography==41.0.7
+sqlalchemy==2.0.23
+aiohttp==3.9.1
+colorama==0.4.6
+rich==13.7.0
+sqlmap
+sublist3r

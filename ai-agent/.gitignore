@@ -1,0 +1,8 @@
+.venv-tools/
+tools/XSStrike/
+config/remote.local.json
+logs/*.local.log
+tmp-*.json
+tmp-*.txt
+scaffold-output/
+data/github-code-search-cache/
